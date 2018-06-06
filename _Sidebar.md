@@ -42,6 +42,7 @@
 
 [Backup and Restore](./Backup-And-Restore)
 
+[Verify a Release Artifact](./Verify-Release-Artifacts)
 
 ### Tutorials
 
