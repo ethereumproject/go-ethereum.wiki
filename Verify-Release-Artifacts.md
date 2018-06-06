@@ -1,6 +1,8 @@
- `.zip.sig` and `.tar.gz.sig` files are detached PGP signatures
- `.zip.asc` and `.tar.gz.asc` files are _ascii-armored_ detached PGP signatures
- `.zip` and `.tar.gz` are archive (compressed) files containing the `geth` executable
+> To extract a .tar a file (eg. `signatures.tar`), use `tar -xf signatures.tar`.
+
+-  `.zip.sig` and `.tar.gz.sig` files are detached PGP signatures
+- `.zip.asc` and `.tar.gz.asc` files are _ascii-armored_ detached PGP signatures
+- `.zip` and `.tar.gz` are archive (compressed) files containing the `geth` executable
 
 __To verify a release with a signature:__ First, make sure you have a `gpg` tool installed, eg. `gnupg` or `gnupg2`. Then, if you haven't already, you'll need to download and import the signing key, which you'll find [here](https://raw.githubusercontent.com/ethereumproject/volunteer/master/Volunteer-Public-Keys/). This step is included below.
 
