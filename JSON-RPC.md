@@ -1307,6 +1307,8 @@ params: [
   - `gasUsed `: `QUANTITY ` - The amount of gas used by this specific transaction alone.
   - `contractAddress `: `DATA`, 20 Bytes - The contract address created, if the transaction was a contract creation, otherwise `null`.
   - `logs`: `Array` - Array of log objects, which this transaction generated.
+  - Since v5.5.0:
+    - `status`: `QUANTITY` - `1` if transaction succeeded, `0` otherwise. `status` is not available for blocks synced in fast mode.
 
 ##### Example
 ```js
