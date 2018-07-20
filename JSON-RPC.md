@@ -1079,6 +1079,7 @@ params: [
   - `stateRoot`: `DATA`, 32 Bytes - the root of the final state trie of the block.
   - `receiptsRoot`: `DATA`, 32 Bytes - the root of the receipts trie of the block.
   - `miner`: `DATA`, 20 Bytes - the address of the beneficiary to whom the mining rewards were given.
+  - `mixHash`: `DATA`, 32 Bytes - the mixHash of the block, used for quick difficulty verification. __Note__ that this field is only available in the geth classic client beginning with version v5.5.0.
   - `difficulty`: `QUANTITY` - integer of the difficulty for this block.
   - `totalDifficulty`: `QUANTITY` - integer of the total difficulty of the chain until this block.
   - `extraData`: `DATA` - the "extra data" field of this block.
@@ -1109,6 +1110,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"eth_getBlockByHash","params":["0
     "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
     "stateRoot": "0xd5855eb08b3387c0af375e9cdb6acfc05eb8f519e419b874b6ff2ffda7ed1dff",
     "miner": "0x4e65fda2159562a496f9f3522f89122a3088497a",
+    "mixHash": "0xe971ec64341771606e55d6b4ca35a1a6b35ee3d5145a99d05921026d1527c09",
     "difficulty": "0x027f07", // 163591
     "totalDifficulty":  "0x027f07", // 163591
     "extraData": "0x0000000000000000000000000000000000000000000000000000000000000000",
