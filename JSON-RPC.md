@@ -1310,9 +1310,9 @@ params: [
   - `contractAddress `: `DATA`, 20 Bytes - The contract address created, if the transaction was a contract creation, otherwise `null`.
   - `logs`: `Array` - Array of log objects, which this transaction generated.
 
-Since v5.5.0:
+Since v5.5.1:
 
-  - `status`: `QUANTITY` - `1` if transaction succeeded, `0` otherwise. `status` is not available for blocks synced in fast mode.
+  - `status`: `QUANTITY` - `"0x1"` if transaction succeeded, `"0x0"` otherwise. `status` is not available for blocks synced in fast mode.
 
 ##### Example
 ```js
@@ -1334,7 +1334,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"eth_getTransactionReceipt","para
      logs: [{
          // logs as returned by getFilterLogs, etc.
      }, ...]
-     status: 1,
+     status: "0x1",
   }
 }
 ```
