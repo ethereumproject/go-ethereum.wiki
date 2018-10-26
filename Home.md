@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./wiki/images/ETC_LOGO_Full_Color_Black.png" width="150"/>
+  <img src="https://github.com/ETCDEVTeam/design/raw/master/Product%20Logos/RGB%20(digital)/png/EthereumClassic_green.png" width="450"/>
 </p>
 
 __Go-Ethereum__ is a Go language implementation of Ethereum Classic, supporting the _original_ blockchain and its philosophy of immutability,  censorship-resistance, and resilient distributed applications.
