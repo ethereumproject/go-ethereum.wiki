@@ -38,7 +38,7 @@ By installing and running `geth`, you can take part in the Ethereum Classic live
 - [Contracts and Transactions](./Contracts-and-Transactions)
 
 ### Developers
-This is an open source project made by and for a passionate and [welcoming community](https://github.com/ethereumproject/volunteer). The ETCDEV team is lead by @splix, and __Go-Ethereum__'s lead developer is @whilei (who goes by @ia on Slack). Get yourself [an invitation to Slack](http://ethereumclassic.herokuapp.com/), read the [Contributing Guidelines](https://github.com/ethereumproject/rfc/blob/master/1/README.md), and [find or make an issue](https://github.com/ethereumproject/go-ethereum/issues).
+This is an open source project made by and for a passionate and [welcoming community](https://github.com/ethereumproject/volunteer). The ETC Labs Core team is lead by [@stevanlohja](https://github.com/stevanlohja), and Go-Ethereum's lead developer is [@meowsbits](https://github.com/meowsbits). Introduce yourself on [Discord](https://discordapp.com/invite/NgzMPaj), read the [Contributing Guidelines](https://github.com/ethereumproject/rfc/blob/master/1/README.md), and find or make an [issue](https://github.com/ethereumproject/go-ethereum/issues).
 
 #### Install dependencies and build
 Building and testing geth requires both Go >=1.8 and a C compiler.
@@ -84,11 +84,10 @@ You can also use `geth attach` to begin a Javascript console session with an alr
 
 ### Issues and Support
 
-Please browse our [FAQ Wiki page](./FAQ) to see if there's already an answer to your question. If there isn't, please file an issue or get [in touch with us on Slack](http://ethereumclassic.herokuapp.com/) (#help or #development channels, preferably).
+Please browse our [FAQ Wiki page](./FAQ) to see if there's already an answer to your question. If there isn't, please file an issue or get [in touch with us on Disorc](https://discordapp.com/invite/NgzMPaj) (#help or #development channels, preferably).
 
 #### Reporting
-
-Security issues are best sent to splix@etcdevteam.org, isaac.ardis@gmail.com, or shared in PM with devs on one of the Slack channels.
+Security issues are best sent to stevan.l@etclabs.org, dean.p@etclabs.org, or shared in PM with devs on the [Discord](https://discordapp.com/invite/NgzMPaj) channel.
 
 Non-sensitive bug reports are welcome on Github. Please always state the version (on master) or commit of your build (if on develop), give as much detail as possible about the situation and the anomaly that occurred. Provide logs or stacktrace if you can.
 
